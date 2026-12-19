@@ -26,7 +26,7 @@ python scripts/06_hybrid_search.py      # додатково: BM25 + RRF
 фільтри «останні 5 років» і «до 2015» з частини 3 безглузді. Тому `01_prepare_data.py` бере випадкову вибірку з усього файлу
 (reservoir sampling, `seed=42`, один прохід) — 10 000 статей з 148 категорій за 2007–2026 роки.
 
-**Про дані та запуск.** Вибірку взято з дзеркала знімка метаданих arXiv на HuggingFace (`librarian-bots/arxiv-metadata-snapshot`), у тому самому форматі, що й `arxiv-metadata-oai-snapshot.json`. Індекси створені в Pinecone Starter (serverless, AWS `us-east-1`), весь вивід нижче отримано саме звідти.
+Індекси створені в Pinecone Starter (serverless, AWS `us-east-1`).
 
 ---
 
